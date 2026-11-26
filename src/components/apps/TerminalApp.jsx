@@ -53,7 +53,7 @@ const COMMANDS = {
       { type: 'accent', text: 'Devvrat Sharma' },
       { type: 'text', text: 'Role      → Associate System Engineer @ IBM India' },
       { type: 'text', text: 'Domain    → Oracle Cloud Middleware' },
-      { type: 'text', text: 'Location  → Bangalore, India' },
+      { type: 'text', text: 'Location  → New Delhi, India' },
       { type: 'text', text: 'Education → B.Tech IT, GGSIPU' },
       { type: 'text', text: 'Focus     → Backend · AI · Full-stack' },
       { type: 'dim', text: 'Certified → IBM Data Science · AWS GenAI' },
